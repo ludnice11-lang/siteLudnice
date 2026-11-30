@@ -26,22 +26,22 @@ Este site é a montra do meu trabalho. Nele, quem precisa de um site pode:
 
 | Serviço | O que é |
 |---|---|
-| 🏢 **Site institucional** | Várias páginas para apresentar uma empresa: quem é, o que faz e onde a encontrar. |
-| 🚀 **Landing page** | Uma página só, feita para o cliente agir: falar no WhatsApp ou comprar. |
-| 📱 **PWA (Aplicação Web Progressiva)** | Um site que se instala no telemóvel como uma app, sem precisar de lojas de apps. |
-| 🔧 **Manutenção** | Atualização de textos, fotos e preços sempre que for preciso. |
-| 📍 **Perfil no Google** | Configuração do perfil do negócio para aparecer nas pesquisas e no Google Maps. |
+| **Site institucional** | Várias páginas para apresentar uma empresa: quem é, o que faz e onde a encontrar. |
+| **Landing page** | Uma página única, pensada para levar o cliente a agir: entrar em contacto ou comprar. |
+| **PWA (Aplicação Web Progressiva)** | Um site que se instala no telemóvel como uma app, sem depender das lojas de apps. |
+| **Manutenção** | Atualização de textos, fotos e preços sempre que for necessário. |
+| **Perfil no Google** | Configuração do perfil do negócio para aparecer nas pesquisas e no Google Maps. |
 
 ## Funcionalidades do site
 
-- 📱 **Responsivo:** funciona bem no telemóvel, no tablet e no computador.
-- ☰ **Menu "hambúrguer"** no telemóvel, que abre e fecha ao tocar.
-- 🃏 **Cartões de serviço** que mostram mais detalhes ao clicar.
-- 🇵🇹🇧🇷 **Preços por país:** um botão troca os valores entre euros e reais.
-- 💬 **Formulário de orçamento** que monta a mensagem e abre o WhatsApp.
-- ✨ **Animações suaves:** as secções aparecem ao rolar a página.
-- ⬆️ **Botão "voltar ao início"** que só aparece depois de rolar.
-- 🔗 **Prévia ao partilhar:** título, texto e imagem bonitos no WhatsApp e no Facebook.
+- **Design responsivo:** adapta-se ao telemóvel, ao tablet e ao computador.
+- **Menu para telemóvel:** abre e fecha com um toque.
+- **Cartões de serviço:** mostram mais detalhes ao clicar.
+- **Preços por país:** alternância entre valores em euros e em reais.
+- **Formulário de orçamento:** prepara a mensagem e abre o WhatsApp.
+- **Animações suaves:** as secções surgem à medida que a página é percorrida.
+- **Botão "voltar ao início":** aparece apenas depois de rolar a página.
+- **Prévia ao partilhar:** título, descrição e imagem próprios no WhatsApp e no Facebook.
 
 ## Mostruário
 
