@@ -346,6 +346,26 @@ h1, h2, h3 {
   margin: 0.5rem 0 1.5rem;
 }
 
+/* Espaço entre um projeto e o seguinte.
+   ".projeto + .projeto" = um projeto que vem LOGO DEPOIS de outro projeto (ou seja, do 2.º em diante) */
+.projeto + .projeto {
+  margin-top: 3.5rem;
+}
+
+/* Etiqueta "Demo" ao lado do nome: uma pílula pequena e arredondada */
+.etiqueta-demo {
+  display: inline-block;
+  vertical-align: middle;      /* alinha a pílula com o meio do título */
+  margin-left: 0.4rem;         /* espaço entre o nome e a pílula */
+  padding: 0.15rem 0.6rem;
+  border: 1px solid var(--cor-principal);
+  border-radius: 999px;        /* cantos totalmente redondos (formato de pílula) */
+  color: var(--cor-principal);
+  font-size: 0.75rem;          /* letra menor que o título */
+  text-transform: uppercase;   /* escreve em MAIÚSCULAS */
+  letter-spacing: 0.05em;
+}
+
 /* =========================================================
    SOBRE MIM
    ========================================================= */
